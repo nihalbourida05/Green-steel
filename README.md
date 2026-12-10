@@ -59,18 +59,16 @@ The verified information can support:
 
 This repository currently contains **conceptual diagrams and their explanations**. It does not claim to contain an implemented software platform, deployed sensors, or validated emissions calculations.
 
-Decarbonization-System-Diagrams/
-├── README.md
-├── images/
-│   ├── system-architecture.webp
-│   └── carbon-tracking-workflow.webp
-├── diagrams/
-│   ├── diagram1.html
-    └── diagram2.html
+## Repository Contents
 
+```text
+.
+├── README.md
+└── images/
+    ├── system-architecture.webp
+    └── carbon-tracking-workflow.webp
 ```
 
 ## Purpose
 
 The objective of this concept is to show how renewable energy, energy efficiency, material traceability, and carbon reporting could work together to support the decarbonization of steel manufacturing.
-
