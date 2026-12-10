@@ -59,7 +59,14 @@ The verified information can support:
 
 This repository currently contains **conceptual diagrams and their explanations**. It does not claim to contain an implemented software platform, deployed sensors, or validated emissions calculations.
 
-
+Decarbonization-System-Diagrams/
+├── README.md
+├── images/
+│   ├── system-architecture.webp
+│   └── carbon-tracking-workflow.webp
+├── diagrams/
+│   ├── diagram1.html
+    └── diagram2.html
 
 ```
 
