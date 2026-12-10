@@ -15,7 +15,7 @@ The repository contains two conceptual views:
 
 The architecture is organized into four interconnected subsystems.
 
-![System architecture diagram](images/system-architecture.webp)
+![System Architecture](diagram1%20image.png)
 
 ### Subsystem 1 — Green Energy
 - Uses sunlight, wind, and seawater as renewable-energy inputs.
@@ -41,7 +41,7 @@ The architecture is organized into four interconnected subsystems.
 
 The second diagram describes a four-stage data pipeline.
 
-![Carbon tracking workflow diagram](images/carbon-tracking-workflow.webp)
+![Carbon Tracking Workflow](diagram2%20image.png)
 
 1. **Measure** — IoT sensors and RFID scanners provide measurements.
 2. **Collect** — energy and material data are gathered.
